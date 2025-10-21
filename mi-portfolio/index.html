@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorge Rodríguez – Portfolio DAM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <!-- Menú superior -->
+  <nav>
+    <ul>
+      <li><a href="#quien-soy">Quién soy</a></li>
+      <li><a href="#competencias">Competencias</a></li>
+      <li><a href="#productos">Mis proyectos</a></li>
+      <li><a href="#cv">CV / Currículum</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero con nombre y botones -->
+  <section class="hero">
+    <div class=""></div>
+    <h1>Jorge Rodríguez</h1>
+    <p>Desarrollador Back-End, y comercial de ventas</p>
+    <div class="botones">
+      <a href="pdf/CV 2.pdf" download>Descargar CV 📄</a>
+      <a href="#contacto">Contáctame ✉️</a>
+    </div>
+  </section>
+
+  <!-- Secciones -->
+  <section id="quien-soy" class="quien-soy-con-imagen">
+    
+    <div class="texto-quien-soy">
+      <h2>Quién soy</h2>
+      <p>Soy un trabajador constante y comprometido con muchas ganas de seguir aprendiendo.
+        Entre mis habilidades destacan la capacidad de trabajar en equipo y la capacidad de resolución de problemas.
+      </p>
+      <p>Entre mis hobbies destaca la música y el cine.
+      </p>
+    </div>
+  </section>
+
+  <section id="competencias">
+    <div class="contenido-competencias">
+      
+      <div class="contenido-competencias">
+      <h2>Competencias técnicas</h2>
+      <ul>
+        <li>Se usar varios lenguajes como Kotlin, Jetpack Compose, JAVA, Java FX, C#, SQL, Python, HTML y CSS.</li>
+        <li>Me gusta la programación orientada a objetos y el desarrollo de interfaces</li>
+        <li>Me gusta resolver problemas y encontrar soluciones creativas</li>
+        <li>Estoy acostumbrado a leer código ajeno y entenderlo</li>
+        <li>Me gusta el código limpio y bien factorizado, para que sea fácil de leer y modificar</li>
+      </ul>
+      </div>
+    
+
+    
+    <h2>Competencias personales</h2>
+    <ul>
+      <li>Soy curioso y me encanta aprender cosas nuevas</li>
+      <li>También soy muy creativo</li>
+      <li>Soy trabajador y constante</li>
+      <li>No me da miedo reconocer cuando necesito ayuda al igual que no dudo en ayudar a los que me necesiten en lo que pueda</li>
+    </ul>
+    </div>
+  
+  </section> 
+
+  <section id="productos">
+    <h2>Proyectos</h2>
+    <div class="galeria-proyectos">
+      
+    <!--Proyecto PRCLASE01-->
+    <div class="tarjeta-proyecto doble">
+      <div class="portada-proyecto">
+        <img src="img/jc.png" alt="Interactuando con Android Studio">
+      </div>
+      <div class="info-proyecto">
+        <h3>Primeros pasos Jetpack Compose</h3>
+        <p>introducción a Jetpack Compose, actividad basada en saludar al usuario si es que rellena todos los campos.</p>
+        <a href="proyectos/PRCLASE01.zip" download class="boton-descarga">Descargar proyecto 📦</a>
+      </div>
+    </div>
+    <!--Proyecto videojuego-->
+    <div class="tarjeta-proyecto doble">
+      <div class="portada-proyecto">
+        <img src="img/Oh-Mummy.jpg" alt="Interfaz de un nuevo registro">
+      </div>
+      <div class="info-proyecto">
+        <h3>Videojuego "Oh Mummy!"</h3>
+        <p>Videojuego de los 80</p>
+        <a href="proyectos/OhMummy (3).zip" download class="boton-descarga">Descargar proyecto 📦</a>
+      </div>
+    </div>
+    
+    </div>
+     <!-- Proyecto Organikvelas -->
+    <div class="tarjeta-proyecto doble">
+      <div class="portada-proyecto">
+        <img src="img/Logo Organikvelas.jpg" alt="Dibujo creativo">
+      </div>
+      <div class="info-proyecto">
+        <h3>Organikvelas</h3>
+        <p>Proyecto de tienda de velas online.</p>
+        <a href="https://github.com/jorjete/OnFire_3" download class="boton-descarga">Ir a mi perfil de git hub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv">
+    <h2>CV / Currículum</h2>
+    <p>Puedes descargar mi currículum actualizado en PDF o consultarlo en línea.</p>
+    <a href="pdf/CV 2.pdf" download class="boton-cv">Descargar CV 📄</a>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="info-contacto">
+      <p><strong>Email:</strong>jorgejuanrodriguezreyes1982@gmail.com</p>
+      <p><strong>Teléfono:</strong>+34 645793121</p>
+      <p><strong>LinkedIn:</strong><a href="https://www.linkedin.com/in/jorge-rodriguez-b0ab7038b/" target="_blank">linkedin.com/in/jorge-rodriguez-b0ab7038b</a></p>
+      <p><strong>GitHub:</strong><a href="https://github.com/jorjete" target="_blank">github.com/jorjete</a></p>
+      
+    </div>
+    <!--<form>
+      <input type="text" placeholder="Tu nombre" required><br><br>
+      <input type="email" placeholder="Tu correo" required><br><br>
+      <textarea placeholder="Tu mensaje" rows="5" required></textarea><br><br>
+      <button type="submit">Enviar</button>
+    </form>!-->
+  </section>
+
+  <footer>
+    © 2025 Jorge Rodríguez – Portfolio DAM
+  </footer>
+
+<!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+  particlesJS("fondo-particulas", {
+    "particles": {
+      "number": {
+        "value": 60,
+        "density": {
+          "enable": true,
+          "value_area": 800
+        }
+      },
+      "color": { "value": "#5a2ea6" },
+      "shape": {
+        "type": "circle",
+        "stroke": { "width": 0, "color": "#000000" }
+      },
+      "opacity": {
+        "value": 0.3,
+        "random": true
+      },
+      "size": {
+        "value": 4,
+        "random": true
+      },
+      "line_linked": {
+        "enable": true,
+        "distance": 150,
+        "color": "#9b59b6",
+        "opacity": 0.2,
+        "width": 1
+      },
+      "move": {
+        "enable": true,
+        "speed": 2,
+        "direction": "none",
+        "random": false,
+        "straight": false,
+        "out_mode": "out"
+      }
+    },
+    "interactivity": {
+      "detect_on": "canvas",
+      "events": {
+        "onhover": { "enable": true, "mode": "grab" },
+        "onclick": { "enable": false }
+      },
+      "modes": {
+        "grab": { "distance": 140, "line_linked": { "opacity": 0.5 } }
+      }
+    },
+    "retina_detect": true
+  });
+</script>
+
+</body>
+</html>
